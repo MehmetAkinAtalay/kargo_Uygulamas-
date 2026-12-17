@@ -1,0 +1,16 @@
+D:\15.12.26\kargo_Uygulaması\bin\Debug\net8.0-windows\kargo_Uygulaması.exe
+D:\15.12.26\kargo_Uygulaması\bin\Debug\net8.0-windows\kargo_Uygulaması.deps.json
+D:\15.12.26\kargo_Uygulaması\bin\Debug\net8.0-windows\kargo_Uygulaması.runtimeconfig.json
+D:\15.12.26\kargo_Uygulaması\bin\Debug\net8.0-windows\kargo_Uygulaması.dll
+D:\15.12.26\kargo_Uygulaması\bin\Debug\net8.0-windows\kargo_Uygulaması.pdb
+D:\15.12.26\kargo_Uygulaması\obj\Debug\net8.0-windows\kargo_Uygulaması.Form1.resources
+D:\15.12.26\kargo_Uygulaması\obj\Debug\net8.0-windows\kargo_Uygulaması.csproj.GenerateResource.cache
+D:\15.12.26\kargo_Uygulaması\obj\Debug\net8.0-windows\kargo_Uygulaması.GeneratedMSBuildEditorConfig.editorconfig
+D:\15.12.26\kargo_Uygulaması\obj\Debug\net8.0-windows\kargo_Uygulaması.AssemblyInfoInputs.cache
+D:\15.12.26\kargo_Uygulaması\obj\Debug\net8.0-windows\kargo_Uygulaması.AssemblyInfo.cs
+D:\15.12.26\kargo_Uygulaması\obj\Debug\net8.0-windows\kargo_Uygulaması.csproj.CoreCompileInputs.cache
+D:\15.12.26\kargo_Uygulaması\obj\Debug\net8.0-windows\kargo_Uygulaması.dll
+D:\15.12.26\kargo_Uygulaması\obj\Debug\net8.0-windows\refint\kargo_Uygulaması.dll
+D:\15.12.26\kargo_Uygulaması\obj\Debug\net8.0-windows\kargo_Uygulaması.pdb
+D:\15.12.26\kargo_Uygulaması\obj\Debug\net8.0-windows\kargo_Uygulaması.genruntimeconfig.cache
+D:\15.12.26\kargo_Uygulaması\obj\Debug\net8.0-windows\ref\kargo_Uygulaması.dll
